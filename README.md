@@ -38,5 +38,5 @@
 
 ### Contact
 
-- GitHub: [@mookmeh](https://github.com/mookmeh)
+- GitHub: [mookmeh](https://github.com/mookmeh)
 - LinkedIn: [Chutikanmanee Winijratanaporn](https://www.linkedin.com/in/chutikanmanee-winijratanaporn/)
